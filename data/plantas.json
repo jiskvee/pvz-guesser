@@ -1,0 +1,325 @@
+{
+  "Lanzaguisantes": {
+    "coste_alto": false,
+    "coste_medio": true,
+    "coste_bajo": false,
+    "atacante": true,
+    "muralla": false,
+    "productor": false,
+    "nocturna": false,
+    "corto_rango": false,
+    "instantanea": false,
+    "uso_unico": false,
+    "acuatica": false,
+    "catapulta": false,
+    "multilinea": false,
+    "dañoarea": false,
+    "deja_efecto": false,
+    "ataca_atras": false,
+    "algo_dinero": false,
+    "ayudaplanta": false,
+    "antiniebla": false,
+    "antiglobos": false,
+    "va_encima": false,
+    "cometumbas": false
+  },
+  "Girasol": {
+    "coste_bajo": true,
+    "productor": true
+  },
+  "Petacereza": {
+    "coste_medio": true,
+    "atacante": true,
+    "instantanea": true,
+    "uso_unico": true,
+    "dañoarea": true,
+    "multilinea": true,
+    "corto_rango": true
+  },
+  "Nuez": {
+    "coste_bajo": true,
+    "muralla": true
+  },
+  "Papapum": {
+    "coste_bajo": true,
+    "atacante": true,
+    "instantanea": true,
+    "uso_unico": true,
+    "dañoarea": true,
+    "corto_rango": true
+  },
+  "Hielaguisantes": {
+    "coste_medio": true,
+    "atacante": true,
+    "deja_efecto": true
+  },
+  "Planta carnivora": {
+    "coste_medio": true,
+    "atacante": true,
+    "corto_rango": true
+  },
+  "Repetidora": {
+    "coste_alto": true,
+    "atacante": true
+  },
+
+
+
+  "Seta desesporada": {
+    "coste_bajo": true,
+    "atacante": true,
+    "corto_rango": true,
+    "nocturna": true
+  },
+  "Seta solar": {
+    "coste_bajo": true,
+    "productor": true,
+    "nocturna": false
+  },
+  "Humoseta": {
+    "coste_bajo": true,
+    "atacante": true,
+    "corto_rango": true,
+    "dañoarea": true,
+    "nocturna": true
+  },
+  "Cometumbas": {
+    "coste_bajo": true,
+    "uso_unico": true,
+    "instantanea": true,
+    "va_encima": true,
+    "cometumbas": true
+  },
+  "Hipnoseta": {
+    "coste_bajo": true,
+    "uso_unico": true,
+    "corto_rango": true,
+    "deja_efecto": true,
+    "nocturna": true
+  },
+  "Seta miedica": {
+    "coste_bajo": true,
+    "atacante": true,
+    "nocturna": true
+  },
+  "Seta congelada": {
+    "coste_bajo": true,
+    "uso_unico": true,
+    "instantanea": true,
+    "deja_efecto": true,
+    "multilinea": true,
+    "nocturna": true
+  },
+  "Petaseta": {
+    "coste_medio": true,
+    "uso_unico": true,
+    "instantanea": true,
+    "dañoarea": true,
+    "multilinea": true,
+    "nocturna": true
+  },
+
+
+
+  "Nenufar": {
+    "coste_bajo": true,
+    "ayudaplanta": true,
+    "acuatica": true
+  },
+  "Apisonaflor": {
+    "coste_bajo": true,
+    "atacante": true,
+    "uso_unico": true,
+    "dañoarea": true,
+    "corto_rango": true,
+    "ataca_atras": true
+  },
+  "Tripetidora": {
+    "coste_alto": true,
+    "atacante": true,
+    "multilinea": true
+  },
+  "Zampalga": {
+    "coste_bajo": true,
+    "atacante": true,
+    "uso_unico": true,
+    "corto_rango": true,
+    "acuatica": true
+  },
+  "Jalapeño": {
+    "coste_medio": true,
+    "atacante": true,
+    "instantanea": true,
+    "uso_unico": true,
+    "dañoarea": true
+  },
+  "Pinchohierba": {
+    "coste_medio": true,
+    "atacante": true,
+    "dañoarea": true,
+    "corto_rango": true
+  },
+  "Plantorcha": {
+    "coste_medio": true,
+    "ayudaplanta": true
+  },
+  "Nuez cascarrabias": {
+    "coste_medio": true,
+    "muralla": true
+  },
+
+
+
+  "Marseta": {
+    "coste_bajo": true,
+    "atacante": true,
+    "corto_rango": true,
+    "nocturna": true,
+    "acuatica": true
+  },
+  "Planterna": {
+    "coste_bajo": true,
+    "antiniebla": true,
+    "multilinea": true
+  },
+  "Cactus": {
+    "coste_medio": true,
+    "atacante": true,
+    "antiglobos": true
+  },
+  "Trebolador": {
+    "coste_medio": true,
+    "uso_unico": true,
+    "instantanea": true,
+    "multilinea": true,
+    "antiglobos": true,
+    "antiniebla": true
+  },
+  "Bipetidora": {
+    "coste_medio": true,
+    "atacante": true,
+    "ataca_atras": true
+  },
+  "Frustrella": {
+    "coste_medio": true,
+    "atacante": true,
+    "ataca_atras": true,
+    "multilinea": true
+  },
+  "Calabaza": {
+    "coste_medio": true,
+    "muralla": true,
+    "va_encima": true
+  },
+  "Magnetoseta": {
+    "coste_medio": true,
+    "multilinea": true,
+    "ataca_atras": true,
+    "nocturna": true
+  },
+
+
+
+  "Coltapulta": {
+    "coste_medio": true,
+    "atacante": true,
+    "catapulta" : true
+  },
+  "Maceta": {
+    "coste_bajo": true,
+    "ayudaplanta": true
+  },
+  "Lanzamaiz": {
+    "coste_medio": true,
+    "atacante": true,
+    "catapulta": true,
+    "deja_efecto": true
+  },
+  "Frijol": {
+    "coste_bajo": true,
+    "uso_unico": true,
+    "instantanea": true,
+    "va_encima": true,
+    "ayudaplanta": true
+  },
+  "Ajo": {
+    "coste_bajo": true,
+    "muralla": true,
+    "deja_efecto": true
+  },
+  "Paraplanta": {
+    "coste_medio": true,
+    "ayudaplanta": true,
+    "multilinea": true
+  },
+  "Margarita": {
+    "coste_bajo": true,
+    "productor": true,
+    "algo_dinero": true
+  },
+  "Melonpulta": {
+    "coste_alto": true,
+    "atacante": true,
+    "catapulta": true,
+    "dañoarea": true
+  },
+
+
+
+  "Guisantralladora": {
+    "coste_alto": true,
+    "atacante": true,
+    "va_encima": true
+  },
+  "Birasol": {
+    "coste_medio": true,
+    "productor": true,
+    "va_encima": true
+  },
+  "Gasoseta": {
+    "coste_medio": true,
+    "atacante": true,
+    "multilinea": true,
+    "dañoarea": true,
+    "corto_rango": true,
+    "nocturna": true,
+    "va_encima": true
+  },
+  "Rabo de gato": {
+    "coste_alto": true,
+    "atacante": true,
+    "multilinea": true,
+    "ataca_atras": true,
+    "acuatica": true,
+    "va_encima": true
+  },
+  "Melonpulta congelada": {
+    "coste_alto": true,
+    "atacante": true,
+    "dañoarea": true,
+    "deja_efecto": true,
+    "catapulta": true,
+    "va_encima": true
+  },
+  "Magnetoseta dorada": {
+    "coste_bajo": true,
+    "multilinea": true,
+    "ataca_atras": true,
+    "algo_dinero": true,
+    "va_encima": true
+  },
+  "Pinchoroca": {
+    "coste_medio": true,
+    "atacante": true,
+    "dañoarea": true,
+    "corto_rango": true,
+    "va_encima": true
+  },
+  "Mazorcañon": {
+    "coste_alto": true,
+    "atacante": true,
+    "multilinea": true,
+    "dañoarea": true,
+    "va_encima": true
+  }
+}

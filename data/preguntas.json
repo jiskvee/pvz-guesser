@@ -1,0 +1,25 @@
+
+{
+  "coste_alto": "¿Tu planta es de costo alto? (200+ soles)",
+  "coste_medio": "¿Tu planta es de costo medio? (100-175 soles)",
+  "coste_bajo": "¿Tu planta es de costo bajo? (0-75 soles)",
+  "atacante": "¿Tu planta es principalmente para daño?",
+  "muralla": "¿Tu planta tiene mas vida de lo normal?",
+  "productor": "¿Tu planta es productora de recursos?",
+  "nocturna": "¿Tu planta duerme durante el dia?",
+  "corto_rango": "¿Tu planta es de corto alcance?",
+  "instantanea": "¿Tu planta es de uso instantaneo?",
+  "uso_unico": "¿Tu planta es de uso unico?",
+  "acuatica": "¿Tu planta solo se coloca en el agua?",
+  "catapulta": "¿Tu planta lanza proyectiles en un arco?",
+  "multilinea": "¿Tu planta puede afectar lineas distintas a la suya?",
+  "dañoarea": "¿Tu planta ataca haciendo daño en area?",
+  "deja_efecto": "¿Tu planta deja algun efecto negativo en los zombies?",
+  "ataca_atras": "¿Tu planta puede detectar zombies hacia atras?",
+  "algo_dinero": "¿Tu planta interactua con el dinero?",
+  "ayudaplanta": "¿Tu planta no hace nada mas que ayudar a otras directamente?",
+  "antiniebla": "¿Tu planta puede remover la niebla?",
+  "antiglobos": "¿Tu planta puede contrarestar los globos?",
+  "va_encima": "¿Tu planta se planta encima de otras cosas?",
+  "cometumbas": "¿Tu planta elimina el objeto sobre el que se planta?"
+}

@@ -3,7 +3,7 @@
   "coste_alto": "¿Tu planta es de costo alto? (200+ soles)",
   "coste_medio": "¿Tu planta es de costo medio? (100-175 soles)",
   "coste_bajo": "¿Tu planta es de costo bajo? (0-75 soles)",
-  "atacante": "¿Tu planta es principalmente para daño?",
+  "atacante": "¿Tu planta hace daño directo?",
   "muralla": "¿Tu planta tiene mas vida de lo normal?",
   "productor": "¿Tu planta es productora de recursos?",
   "nocturna": "¿Tu planta duerme durante el dia?",

@@ -1,7 +1,10 @@
 from modelos import cargar_datos
 
 EXCLUYENTES = [
-	{"coste_alto", "coste_medio", "coste_bajo"}
+	{"coste_alto", "coste_medio", "coste_bajo"},
+	{"acuatica", "catapulta"},
+	{"nocturna", "catapulta"},
+	{"atacante", "muralla", "productor"}
 ]
 
 
